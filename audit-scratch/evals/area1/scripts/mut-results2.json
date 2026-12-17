@@ -1,0 +1,180 @@
+{
+ "M4": {
+  "id": "M4",
+  "file": "src/core/machining.ts",
+  "line": 398,
+  "what": "half-turn placement: X not turned",
+  "status": "killed",
+  "failedTests": 1,
+  "suiteErr": 0,
+  "files": [
+   "nesting-shape.test.ts"
+  ],
+  "first": [
+   "nesting-shape.test.ts > interlocks triangles that the rectangular engine has to box"
+  ],
+  "total": 33
+ },
+ "M9": {
+  "id": "M9",
+  "file": "src/core/machining.ts",
+  "line": 547,
+  "what": "horizontal drill Z not measured from the top face",
+  "status": "survived",
+  "failedTests": 0,
+  "suiteErr": 0,
+  "files": [],
+  "first": [],
+  "total": 128
+ },
+ "V1": {
+  "id": "V1",
+  "file": "src/core/validator.ts",
+  "line": 188,
+  "what": "OUT_OF_SHEET (part placement) removed",
+  "status": "survived",
+  "failedTests": 0,
+  "suiteErr": 0,
+  "files": [],
+  "first": [],
+  "total": 128
+ },
+ "V6": {
+  "id": "V6",
+  "file": "src/core/validator.ts",
+  "line": 255,
+  "what": "OP_OUTSIDE (hole) removed",
+  "status": "survived",
+  "failedTests": 0,
+  "suiteErr": 0,
+  "files": [],
+  "first": [],
+  "total": 128
+ },
+ "V7": {
+  "id": "V7",
+  "file": "src/core/validator.ts",
+  "line": 257,
+  "what": "DEPTH (through hole past spoilboard) removed",
+  "status": "survived",
+  "failedTests": 0,
+  "suiteErr": 0,
+  "files": [],
+  "first": [],
+  "total": 128
+ },
+ "V9": {
+  "id": "V9",
+  "file": "src/core/validator.ts",
+  "line": 261,
+  "what": "THIN_FLOOR removed",
+  "status": "survived",
+  "failedTests": 0,
+  "suiteErr": 0,
+  "files": [],
+  "first": [],
+  "total": 128
+ },
+ "V12": {
+  "id": "V12",
+  "file": "src/core/validator.ts",
+  "line": 336,
+  "what": "DEPTH_SPOILBOARD (cut-out) removed",
+  "status": "survived",
+  "failedTests": 0,
+  "suiteErr": 0,
+  "files": [],
+  "first": [],
+  "total": 128
+ },
+ "V13": {
+  "id": "V13",
+  "file": "src/core/validator.ts",
+  "line": 338,
+  "what": "DEPTH (cut-out deeper than the tool reach) removed",
+  "status": "survived",
+  "failedTests": 0,
+  "suiteErr": 0,
+  "files": [],
+  "first": [],
+  "total": 128
+ },
+ "V14": {
+  "id": "V14",
+  "file": "src/core/validator.ts",
+  "line": 97,
+  "what": "DEPTH_SPOILBOARD (machine through depth) removed",
+  "status": "survived",
+  "failedTests": 0,
+  "suiteErr": 0,
+  "files": [],
+  "first": [],
+  "total": 128
+ },
+ "V17": {
+  "id": "V17",
+  "file": "src/core/validator.ts",
+  "line": 340,
+  "what": "OUT_OF_SHEET (cut-out outline leaves the sheet) removed",
+  "status": "survived",
+  "failedTests": 0,
+  "suiteErr": 0,
+  "files": [],
+  "first": [],
+  "total": 128
+ },
+ "V21": {
+  "id": "V21",
+  "file": "src/core/validator.ts",
+  "line": 278,
+  "what": "OP_HITS_NEIGHBOUR (groove run-out) removed",
+  "status": "survived",
+  "failedTests": 0,
+  "suiteErr": 0,
+  "files": [],
+  "first": [],
+  "total": 128
+ },
+ "V22": {
+  "id": "V22",
+  "file": "src/core/validator.ts",
+  "line": 91,
+  "what": "TOOL_MISSING (cut-out router not in table) removed",
+  "status": "survived",
+  "failedTests": 0,
+  "suiteErr": 0,
+  "files": [],
+  "first": [],
+  "total": 128
+ },
+ "V23": {
+  "id": "V23",
+  "file": "src/core/validator.ts",
+  "line": 274,
+  "what": "OUT_OF_SHEET (groove outside the sheet) removed",
+  "status": "survived",
+  "failedTests": 0,
+  "suiteErr": 0,
+  "files": [],
+  "first": [],
+  "total": 128
+ },
+ "P3": {
+  "id": "P3",
+  "file": "src/core/pipeline.ts",
+  "line": 87,
+  "what": "3D MPR output on regardless of the switch",
+  "status": "killed",
+  "failedTests": 2,
+  "suiteErr": 0,
+  "files": [
+   "cam-3d-flat-helical.test.ts",
+   "cam-3d-integration.test.ts"
+  ],
+  "first": [
+   "cam-3d-flat-helical.test.ts > raised panel: every level pass is one contour at its floor depth; written only with both switches on (off by default)",
+   "cam-3d-integration.test.ts > switch off (the default): roughing and waterline are not written, and the export checker says why"
+  ],
+  "total": 98
+ }
+}

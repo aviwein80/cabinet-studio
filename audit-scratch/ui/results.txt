@@ -1,0 +1,337 @@
+### e6-01-export.mjs
+E6-01-ina PASS New job dialog creates a job with Enter
+E6-01-inb PASS Add cabinet from templates x7 :: stored 7
+E6-01-inc PASS Arrange places every cabinet :: 7/7; fill gap offered=false; cabinets now 7
+E6-01-in INFO room notices: 
+E6-01-inc2 PASS Room tab has no "<n> mm" text in inch mode
+E6-01-ind PASS Cut list shows part rows :: 75 rows
+E6-01-ind2 FAIL Cut list tab has no "<n> mm" text in inch mode :: PIN-5	Shelf pin 5 mm	24 | SALICE-B2VGV-H3	Salice cruciform plate 3 mm, euro screw (B2VGV)
+E6-01-ine PASS Nesting shows sheets :: 5 sheets
+E6-01-ine2 PASS Nesting tab has no "<n> mm" text in inch mode
+E6-01-inq2 FAIL Quote tab has no "<n> mm" text in inch mode :: Hardware	PIN-5 Shelf pin 5 mm	24	pcs		price not s | SALICE-B2VGV-H3 Salice cruciform plate 3 mm, euro screw (B2VGV)
+E6-01-in INFO validation: 0 errors, 14 warnings, 1 info
+E6-01-in INFO Output tab mm text in inch mode: ute and stick-out (flute 42, stick-out 62 mm); T101 feeds, speed | and step-down (18000 rpm, 5000 mm/min (built-in)); Ho
+E6-01-inf PASS Export is disabled until "I will simulate" is ticked
+E6-01-in INFO zip A100_2026-12-17.zip in 353 ms: A100_S01_HDF6-WHT.mpr, A100_S02_PB16-WHT.mpr, A100_S03_PB18-WHT.mpr, A100_S04_PB18-WHT.mpr, A100_S05_PB18-WHT.mpr, A100_areas-costs.csv, A100_bom.csv, A100_cutlist.csv, A100_labels_100x70.pdf, A100_labels_100x70.zpl, A100_quote.pdf, A100_sheet-maps.pdf
+E6-01-ing PASS ZIP holds one .mpr per sheet :: 5 mpr vs 5 sheets
+E6-01-inh-labelsPdf PASS ZIP holds labelsPdf
+E6-01-inh-maps PASS ZIP holds maps
+E6-01-inh-zpl PASS ZIP holds zpl
+E6-01-inh-cut PASS ZIP holds cut
+E6-01-inh-bom PASS ZIP holds bom
+E6-01-inh-areas PASS ZIP holds areas
+E6-01-inh-quote PASS ZIP holds quote
+E6-01-ini PASS MPR files have [H header, VERSION 4.0, CRLF and end mark (5 files)
+E6-01-inj PASS No console errors or uncaught exceptions through the flow
+E6-01-mma PASS New job dialog creates a job with Enter
+E6-01-mmb PASS Add cabinet from templates x5 :: stored 5
+E6-01-mmc PASS Arrange places every cabinet :: 5/5; fill gap offered=false; cabinets now 5
+E6-01-mm INFO room notices: 
+E6-01-mmd PASS Cut list shows part rows :: 59 rows
+E6-01-mme PASS Nesting shows sheets :: 4 sheets
+E6-01-mm INFO validation: 0 errors, 13 warnings, 1 info
+E6-01-mmf PASS Export is disabled until "I will simulate" is ticked
+E6-01-mm INFO zip A200_2026-12-17.zip in 315 ms: A200_S01_HDF6-WHT.mpr, A200_S02_PB16-WHT.mpr, A200_S03_PB18-WHT.mpr, A200_S04_PB18-WHT.mpr, A200_areas-costs.csv, A200_bom.csv, A200_cutlist.csv, A200_labels_100x70.pdf, A200_labels_100x70.zpl, A200_quote.pdf, A200_sheet-maps.pdf
+E6-01-mmg PASS ZIP holds one .mpr per sheet :: 4 mpr vs 4 sheets
+E6-01-mmh-labelsPdf PASS ZIP holds labelsPdf
+E6-01-mmh-maps PASS ZIP holds maps
+E6-01-mmh-zpl PASS ZIP holds zpl
+E6-01-mmh-cut PASS ZIP holds cut
+E6-01-mmh-bom PASS ZIP holds bom
+E6-01-mmh-areas PASS ZIP holds areas
+E6-01-mmh-quote PASS ZIP holds quote
+E6-01-mmi PASS MPR files have [H header, VERSION 4.0, CRLF and end mark (4 files)
+E6-01-mmj PASS No console errors or uncaught exceptions through the flow
+### e6-02-room.mjs
+E6-02a PASS Clicking a cabinet in the plan selects it :: T4
+E6-02b PASS Turned unit T4: width 36" -> 30" keeps its back on the left wall :: width 762 x 0 y 2590.8 (was y 2438.4)
+E6-02b INFO notice: T4 is 6" narrower; its right end stayed where it was along the left wall. T5 moved 6" to the right along the left wall, so the run stays closed. Outlined in the plan and elevations. Undo
+E6-02b INFO T5 after: y 1676.4 (60" = 1524); T4 y 2590.8 + w 762 = 3352.8
+E6-02c[30 1/2] PASS Width field takes "30 1/2" as 30.500" :: stored 774.6999999999999 mm, shows 30-1/2", aria-invalid=false
+E6-02c[30-1/2] PASS Width field takes "30-1/2" as 30.500" :: stored 774.6999999999999 mm, shows 30-1/2", aria-invalid=false
+E6-02c[31.25] PASS Width field takes "31.25" as 31.250" :: stored 793.75 mm, shows 31-1/4", aria-invalid=false
+E6-02c[762 mm] PASS Width field takes "762 mm" as 30.000" :: stored 762 mm, shows 30", aria-invalid=false
+E6-02c[762mm] PASS Width field takes "762mm" as 30.000" :: stored 762 mm, shows 30", aria-invalid=false
+E6-02c[30 1/2"] PASS Width field takes "30 1/2"" as 30.500" :: stored 774.6999999999999 mm, shows 30-1/2", aria-invalid=false
+E6-02c[2' 6"] FAIL Width field takes "2' 6"" as 30.000" :: stored 838.1999999999999 mm, shows 33", aria-invalid=false
+E6-02c[30½] FAIL Width field takes "30½" as 30.500" :: stored 838.1999999999999 mm, shows 33", aria-invalid=false
+E6-02c[30,5] PASS Width field takes "30,5" as 30.500" :: stored 774.6999999999999 mm, shows 30-1/2", aria-invalid=false
+E6-02d[abc] PASS Width field refuses "abc" and keeps 33" :: stored 838.1999999999999, shows "33""
+E6-02d[-5] PASS Width field refuses "-5" and keeps 33" :: stored 838.1999999999999, shows "33""
+E6-02d[0] PASS Width field refuses "0" and keeps 33" :: stored 838.1999999999999, shows "33""
+E6-02d[1/0] PASS Width field refuses "1/0" and keeps 33" :: stored 838.1999999999999, shows "33""
+E6-02d[99999] PASS Width field refuses "99999" and keeps 33" :: stored 838.1999999999999, shows "33""
+E6-02d[1e3] PASS Width field refuses "1e3" and keeps 33" :: stored 838.1999999999999, shows "33""
+E6-02d[empty] PASS Width field refuses "" and keeps 33" :: stored 838.1999999999999, shows "33""
+E6-02e PASS Height off the floor takes 1/2 as 1/2" :: z 12.7, shows 1/2"
+E6-02f PASS Tab applies a typed Height :: height 2032
+E6-02g PASS A width typed for T4 and left focused is not applied to the next cabinet picked (T5) :: T5 width 914.4 (was 914.4); T4 width 508; selected T5; field shows 36"
+E6-02g INFO T4 after the uncommitted "20" + click elsewhere: 508 mm (20 in)
+E6-02h PASS Typed Y moves the cabinet :: y 2540
+E6-02i PASS "Snap back to the wall" is offered once the cabinet is off its wall :: Snap back to the back wall
+E6-02j PASS Snap back puts T2 back on the back wall :: x 914.4 y 3352.8 (was 914.4, 3352.7999999999997)
+E6-02k PASS Typed X takes a mixed number :: x 927.0999999999999
+E6-02l PASS Overlap after a typed X is flagged :: T2 and T3 overlap. Move them, or re-arrange the room. Re-arrange along the back wall
+E6-02m PASS Ctrl+Z undoes the typed X :: x 914.4
+E6-02n PASS Ctrl+Shift+Z redoes it :: x 927.0999999999999
+E6-02o INFO Ctrl+Z inside a focused field: room unchanged; field now "36""
+E6-02p INFO Turn options: 0° · back to the back wall | 90° · back to the right wall | 180° · back to the front wall | 270° · back to the left wall
+E6-02p PASS Turn select turns the cabinet :: rotation 0 -> 90; x 3810 y 3200.3999999999996
+E6-02q PASS Undo button puts the turn back
+E6-02r PASS Copy of T9 (no room beside it): the copy is selected and a notice says it overlaps :: copy T12 at x -4.00" y 4.00" rot 180; T9 x 0.00" y 0.00"
+E6-02r2 FAIL The fallback copy is set inside the room :: alert: "T9 and T12 overlap. T12 runs past a wall. Move them, or re-arrange the room. Re-arrange along the back wall"
+E6-02s PASS Ctrl+Z removes the copy
+E6-02t PASS Room plan + inspector show no "<n> mm" in inch mode
+E6-02u PASS Reload keeps placements, openings and the unit
+E6-02u INFO after reload the app is on the Jobs list (route not persisted, as documented)
+E6-02v PASS No console errors on the Room tab
+### e6-03-elevation.mjs
+E6-03a PASS Elevation of a job with no bases shows the tall cabinet and both wall cabinets :: 96" | T1 | 24" | 84" | W1 | 36" | 30"  floor 54" | W2 | 24" | 30"  floor 54"
+E6-03b PASS An open cabinet (Doors: None) is drawn with its shelf lines in the elevation :: 4 shelf rects
+E6-03c PASS Setting Doors to None in the room updates the elevation at once (doors go, shelves show) :: doors.count 0; shelf rects 4 -> 8; T1 rects 3 -> 5
+E6-03d PASS Setting Doors back to 2 redraws the doors :: shelf rects 4
+E6-03e-ortiz-plan FAIL Ortiz kitchen: plan labels do not overlap each other :: "E2" x "F1" (6x2 px)
+E6-03e-ortiz-elev-back PASS Ortiz kitchen: Back wall elevation labels do not overlap each other
+E6-03e-ortiz-elev-left PASS Ortiz kitchen: Left wall elevation labels do not overlap each other
+E6-03e-ortiz-elev-right PASS Ortiz kitchen: Right wall elevation labels do not overlap each other
+E6-03e-pie-plan FAIL Pie-cut kitchen: plan labels do not overlap each other :: "B2" x "36" × 36"" (19x2 px); "B2" x "30"" (5x7 px); "36" × 36"" x "30"" (14x9 px)
+E6-03e-pie-elev-back PASS Pie-cut kitchen: Back wall elevation labels do not overlap each other
+E6-03e-pie-elev-left PASS Pie-cut kitchen: Left wall elevation labels do not overlap each other
+E6-03e-pie-elev-right PASS Pie-cut kitchen: Right wall elevation labels do not overlap each other
+E6-03e-pantry-plan FAIL Brooks pantry: plan labels do not overlap each other :: "F1" x "E1" (8x2 px); "E2" x "F2" (11x2 px)
+E6-03e-pantry-elev-back FAIL Brooks pantry: Back wall elevation labels do not overlap each other :: "F1" x "E1" (3x3 px); "E2" x "F2" (5x3 px)
+E6-03e-pantry-elev-left PASS Brooks pantry: Left wall elevation labels do not overlap each other
+E6-03e-pantry-elev-right PASS Brooks pantry: Right wall elevation labels do not overlap each other
+E6-03 INFO wall buttons: 3D | Plan | Elevation | Back wall | Front wall | Left wall | Right wall
+E6-03f PASS Plan draws the door and the window
+E6-03g PASS A sliding-door unit over the entry door is a note, not a warning :: S1 slides across D1 (door): a sliding-door unit, on purpose.
+E6-03g INFO library room alert: 
+E6-03h PASS Front wall elevation draws the entry door
+E6-03i PASS Left wall elevation draws the window
+E6-03i INFO left wall label overlaps: 
+E6-03j PASS No console errors
+### e6-04-openings-quote.mjs
+E6-04a PASS Add window: a new opening on the back wall with placeholder sizes :: {"id":"op-9DalpR","kind":"window","wall":"back","at":1676.4,"width":914.4,"height":1219.2,"sill":914.4,"name":"W2","placeholder":true}
+E6-04b PASS A new opening carries a Configure badge
+E6-04c PASS Bookcases standing in the new window are flagged :: T2 stands 6" in W2 (window) on the back wall. T3 stands 30" in W2 (window) on the back wall. Move them, or re-arrange the room. Re-arrange along the back wall
+E6-04d PASS Opening Width "30 1/2" and Sill "1/2" are applied and the placeholder badge goes :: {"id":"op-9DalpR","kind":"window","wall":"back","at":1676.4,"width":774.6999999999999,"height":1219.2,"sill":12.7,"name":"W2"}
+E6-04e PASS An opening wider than its wall is refused :: width 774.6999999999999; field shows 30-1/2"
+E6-04f PASS Undo x3 takes the new window away again :: 2 openings
+E6-04g PASS Redo brings it back
+E6-04h INFO room parts panel: Custom parts shown in the room as plain solids (their outline through their thickness), to see a table or a shaped piece with the cabinets. Display only: nothing here changes how a part is cut. |  | Table top · 60" × 36" × 1-1/2" · placed 0 of 1 | Place | Leg · 28-1/2" × 2-1/2" × 1-1/2" · placed 0 of 4 | Place | Long apron · 52" × 4" × 1-1/2" · placed 0 of 2 | Place | Short apron · 28" × 4" × 1-1/
+E6-04h PASS Room parts panel lists the job's custom parts in inches
+E6-04i PASS Place puts a custom part in the room :: [{"id":"rp-RxiLE5","partId":"cp-top","x":1371.6,"y":1371.6,"z":0,"rotation":0,"stand":"flat","group":"Table"}]
+E6-04j PASS The placed part is drawn in the plan
+E6-04k PASS Placed part: Height off the floor takes 28 1/2 :: z 723.9
+E6-04l PASS Placing a custom part in the room changes nothing on the part itself
+E6-04m PASS A new quote line without a price says "price not set" (never $0)
+E6-04n PASS Quote line description, price and qty are stored on Enter :: {"lines":[{"id":"ql-0wRmzI","description":"Installation, \"on site\"; 2 men","qty":2,"taxable":true,"unitPrice":450.5}]}
+E6-04o PASS The quote shows the line total 2 x 450.50 = 901.00 :: $901.00
+E6-04o INFO total before "price not set" after "$901.00"
+E6-04p INFO unit price after typing "abc": 450.5; field shows "450.5"
+E6-04p PASS A negative unit price is refused :: stored 450.5
+E6-04q PASS Job hardware row is added from the library :: [{"id":"jh--kHuUA","hardwareId":"hw-pin","qty":1}] of 9 options
+E6-04r PASS Job hardware quantity is applied on Enter :: [{"id":"jh--kHuUA","hardwareId":"hw-pin","qty":3}]
+E6-04s INFO Quote tab mm text (inch mode): Hardware	PIN-5 Shelf pin 5 mm	243	pcs		price not | PIN-5 Shelf pin 5 mm
+E6-04t PASS Reload keeps the quote line, the job hardware row and the placed part
+E6-04u PASS No console errors
+### e6-05-notes-latency.mjs
+E6-05 INFO {"label":"8 cabinets (Ortiz kitchen)","keys":41,"typedOk":true,"roundTripMedian":34,"roundTripMax":53,"slowEvents":123,"inputHandlerMedian":5,"inputHandlerMax":12,"eventDurationMax":24,"longTasks":0,"longTaskMax":0,"longTaskTotal":0}
+E6-05 INFO {"label":"45 cabinets","keys":41,"typedOk":true,"roundTripMedian":36,"roundTripMax":59,"slowEvents":123,"inputHandlerMedian":9,"inputHandlerMax":22,"eventDurationMax":48,"longTasks":0,"longTaskMax":0,"longTaskTotal":0}
+E6-05 INFO {"label":"135 cabinets","keys":41,"typedOk":true,"roundTripMedian":50,"roundTripMax":87,"slowEvents":123,"inputHandlerMedian":16,"inputHandlerMax":34,"eventDurationMax":48,"longTasks":0,"longTaskMax":0,"longTaskTotal":0}
+E6-05 INFO {"label":"45 cabinets, 60 such jobs in the shop file","keys":41,"typedOk":true,"roundTripMedian":50,"roundTripMax":94,"slowEvents":123,"inputHandlerMedian":16,"inputHandlerMax":31,"eventDurationMax":40,"longTasks":0,"longTaskMax":0,"longTaskTotal":0}
+E6-05a PASS Every typed character lands in Notes (no dropped keys)
+E6-05b PASS Notes typing on a 45-cabinet job stays under 50 ms per key :: median key->paint 36 ms (8 cabinets: 34 ms), slowest input handler 22 ms, long tasks 0 (max 0 ms)
+E6-05c PASS Notes typing on a 135-cabinet job stays under 100 ms per key :: median key->paint 50 ms, slowest input handler 34 ms, long tasks 0 (max 0 ms, total 0 ms)
+E6-05d PASS Notes typing stays under 100 ms per key when the shop file holds 60 jobs of 45 cabinets :: median key->paint 50 ms (max 94), slowest input handler 31 ms, long tasks 0 (max 0 ms, total 0 ms)
+### e6-06-mm-sweep.mjs
+E6-06 INFO Cabinet editor (pie-cut base): text: om the door edge, and the 3 mm plate screws go 37 mm back from the side's fro
+E6-06 INFO Library / Templates: text: Narrow base (up to ~500 mm) with one door hinged le
+E6-06 INFO Library / Templates (14): text: Narrow base (up to ~500 mm) with one door hinged le
+E6-06 INFO Library / Machining rules: text: Pocket 6 mm || text: Engrave 1 mm || text: V-carve 6 mm || text: Rule 3 → Pocket 6 mm at 5/16" || text: Roughing pocket leaving 0.3 mm, then a finishing profil || input: Pocket 6 mm || input: Engrave 1 mm || input: V-carve 6 mm
+E6-06 INFO Machine & tools: text: 0.1 mm), and the program asks f || text: 100 × 70 mm || text: 101	router	Compression cutter Z2 12 mm (cut-out)	12 mm	42 mm	–	–	–	–	–	–	–	–	– || text: 62 mm	– || text: 102	router	Spiral cutter 8 mm	8 mm	30 mm	–	–	–	–	–	–	–	–	–	50 mm || text: aceholder)	6 mm	35 mm	–	–	–	–	–	–	–	–	–	–	– || text: 105	router	Ball-nose 6 mm (placeholder)	6 mm	25 mm	ball	–	–	–	–	–	–	6 mm	25 || text: mm	50 mm	Collet chuck (placeholde
+E6-06a FAIL Inch shop: no page shows a length in mm outside tool/drill/hardware/machining values :: 28 unexpected hits on 5 of 25 pages (full list: scratch mm-sweep.txt)
+E6-06b PASS No console errors on any page visited
+### e6-07-editor.mjs
+E6-07-in INFO editor labels: Name | Type | Width | Height | Depth | Corner | Carcass | Back | Doors | Toe kick | Toe kick height | Setback | Top | Rail depth | Bottom joint | Dado depth | Joinery | Back fixing | Depth | Setback | Clearance | Shelves | Front setback | Shelf-pin rows | Ø | Depth | Pitch | Front row | Back row | Zone margin | Doors | Gap | Cup Ø | Cup depth | Cup centre | From end | Drawers | Slide | Carcass front edges | Shelf front
+E6-07-ina[Width 33 3/8 Enter] PASS Editor Width takes "33 3/8" + Enter as 847.72 mm :: stored 847.7249999999999; shows 33-3/8"
+E6-07-ina[Width 900 mm Enter] PASS Editor Width takes "900 mm" + Enter as 900.00 mm :: stored 900; shows 35-7/16"
+E6-07-ina[Width 36 Tab] PASS Editor Width takes "36" + Tab as 914.40 mm :: stored 914.4; shows 36"
+E6-07-ina[Depth 23-1/2 Enter] PASS Editor Depth takes "23-1/2" + Enter as 596.90 mm :: stored 596.9; shows 23-1/2"
+E6-07-ina[Depth 24" Enter] PASS Editor Depth takes "24"" + Enter as 609.60 mm :: stored 609.5999999999999; shows 24"
+E6-07-inb PASS Switching the unit and tabbing through fields does not change the stored millimetres
+E6-07-inc PASS Done returns to the job
+E6-07-ind PASS L-part inside corner radius (per part) is typed and shown in inches :: stored 12.7; shows "1/2""; title "Inside corner radius as cut, in inches. Blank: the job's."
+E6-07-ine PASS An explicit "6 mm" wins in an inch shop :: stored 6; shows "0.236""
+E6-07-inf PASS The job's L-part inside corner radius shows in inches :: shows 0.236"
+E6-07-ing PASS No console errors in the editor
+E6-07-mm INFO editor labels: Name | Type | Width | Height | Depth | Corner | Carcass | Back | Doors | Toe kick | Toe kick height | Setback | Top | Rail depth | Bottom joint | Dado depth | Joinery | Back fixing | Depth | Setback | Clearance | Shelves | Front setback | Shelf-pin rows | Ø | Depth | Pitch | Front row | Back row | Zone margin | Doors | Gap | Cup Ø | Cup depth | Cup centre | From end | Drawers | Slide | Carcass front edges | Shelf front
+E6-07-mma[Width 900 Enter] PASS Editor Width takes "900" + Enter as 900.00 mm :: stored 900; shows 900
+E6-07-mma[Width 36" Enter] PASS Editor Width takes "36"" + Enter as 914.40 mm :: stored 914.4; shows 914.4
+E6-07-mma[Width 35 1/2 in Tab] PASS Editor Width takes "35 1/2 in" + Tab as 901.70 mm :: stored 901.6999999999999; shows 901.7
+E6-07-mma[Width 914,4 Enter] PASS Editor Width takes "914,4" + Enter as 914.40 mm :: stored 914.4; shows 914.4
+E6-07-mma[Depth 600.5 Enter] PASS Editor Depth takes "600.5" + Enter as 600.50 mm :: stored 600.5; shows 600.5
+E6-07-mma[Depth 24" Enter] PASS Editor Depth takes "24"" + Enter as 609.60 mm :: stored 609.5999999999999; shows 609.6
+E6-07-mmb PASS Switching the unit and tabbing through fields does not change the stored millimetres
+E6-07-mmc PASS Done returns to the job
+E6-07-mmg PASS No console errors in the editor
+### e6-08-materials-library.mjs
+E6-08a PASS Dialog "Change materials" fits 1440x900 with every control on screen :: box 272,36,1168,864
+E6-08b INFO carcass options: Keep as is | PB18-WHT · Melamine PB 18 white | PB18-OAK · Melamine PB 18 natural oak (grain) | MDF18 · MDF 18 raw (paint grade) | PB16-WHT · Melamine PB 16 white (drawer boxes) | HDF6-WHT · HDF 6 white back | MDF38 · MDF 38 (1-1/2") raw (placeholder) | PLY38 · Plywood 38 (1-1/2") (placeholder)
+E6-08b INFO preview: Also replace part overrides | A board or band set by hand on a single part (cabinet editor) is kept unless this is ticked; ticked, those parts follow the new choice. | 8 cabinets · 29 parts change | Sheets (automatic nest, estimate): 5  6 | PB18-WHT → PB18-OAK · 29 | PB18-OAK sheets 0 → 3 | PB18-WHT sheets 3 → 1 | Cabinet	Part	Board	Edges	Size
+E6-08b PASS Change materials preview lists the parts that change and sheets before/after
+E6-08c FAIL Dialog "Change materials (preview shown)" fits 1440x900 with every control on screen :: box 272,36,1168,864; off-screen: Cancel, Preview, Apply to 8 cabinets
+E6-08d PASS Apply changes the carcass board on the job's cabinets :: 8 of 8 cabinets changed; keys carcassMaterialId,backMaterialId,doorMaterialId
+E6-08e PASS An "Undo material change" button is offered on the Cabinets tab
+E6-08f PASS One undo puts every cabinet back exactly
+E6-08g0 PASS Apply is disabled until Preview has been looked at
+E6-08g INFO after a reload the material undo is gone (documented: kept while the app runs)
+E6-08h FAIL Dialog "Edit material" fits 1440x900 with every control on screen :: box 464,45,976,855; off-screen: Cancel, Save
+E6-08h INFO edit dialog: Edit material | Amber notes mark fields that move holes, cut sizes or sheets. Everything else is a label. This item is stored as mat-hdf6-white, so renaming it does not break jobs. | Code | Label only. The BOM shows this text. Jobs still point at the id. | Name | Label only. Changing the name does not move holes or resize parts. | Thickness | in | Drives geometry. Part thickness and the nesting sheet both follow this. | Sheet length | in | Drives nesting. | Sheet width | in | Drives nesting. | G
+E6-08i PASS A thickness change used by jobs lists them and asks: update or keep the old values :: Jobs already use this | Thickness, sheet size and grain are used live. Update these jobs, or keep a copy of the old material on the cabinets listed here. New cabinets use the new value. Templates stay on the library item. | L101 Library — T1, T2, T3, T10, T11, T4, T5, T6, T7, T8, T9, S1 | J2052 Ortiz kitchen — E1, B1, B2, B3, B4, B5, E2, F1 | J2055 Reyes laundry — T1, W1, W2 | J2054 Brooks pantry 
+E6-08j PASS Dialog "Edit material: jobs choice" fits 1440x900 with every control on screen :: box 528,260,912,641
+E6-08k INFO library HDF6 thickness 6 -> 8; materials now: PB18-WHT:18, PB18-OAK:18, MDF18:18, PB16-WHT:16, HDF6-WHT:8, MDF38:38, PLY38:38, HDF6-WHT-K:6; Ortiz backs use mat-hdf6-white-kept-u03fck
+E6-08k PASS "Keep old values": the library row is 8 mm and existing jobs still cut 6 mm backs :: job back thickness 6 (shown before: 1/4")
+E6-08l INFO edgeband[0] after typing 0.35 $/ft: {"id":"eb-white-1","code":"EB-WHT-1.0","name":"ABS white 1.0 x 22","thickness":1,"width":22,"color":"#f5f5f2","price":1.148293963254593}
+E6-08l PASS An edgeband price typed per foot is stored per metre :: stored 1.148293963254593
+E6-08m INFO delete buttons on Jobs: 7
+E6-08n PASS No console errors
+### e6-09-blocked-export.mjs
+E6-09 INFO header: 18 errors
+E6-09 INFO validation: 18 errors, 3 warnings
+E6-09a PASS The Output tab lists the blocking error with its reason :: TOOL_MISSINGS2#19#19 hinge-cup: no vertical drill D35 (±0.1 mm) reaching 13.5 mm in the tool table. | TOOL_MISSINGS2#19#19 hinge-cup: no vertical drill D35 (±0.1 mm) reaching 13.5 mm in the tool table. | TOOL_MISSINGS2#20#20 hinge-cup: no vertical drill D35 (±0.1 mm) reaching 13.5 mm in the tool tab
+E6-09b PASS Error count is worded right ("18 errors")
+E6-09b INFO block line: Fix the 18 error(s) below before exporting MPR files.
+E6-09c PASS "Export all to folder" is disabled while an error stands (even with the simulate box ticked)
+E6-09d PASS The "MPR programs" export is disabled while an error stands
+E6-09e INFO enabled buttons on Output with an error: Cabinets | Room | Custom parts | Cut list | Nesting | Quote | Output | Labels PDF One page per label, | Sheet maps PDF A4 layout with  | Labels ZPL Raw Zebra 203 dpi,  | Cut list CSV Grouped parts wit | BOM CSV Sheets, edgeband total | Areas and costs CSV Per sheet  | Quote PDF Board, edgeband, har | Configure | Configure | Configure | Configure | Configure | Configure | Configure | Configure | Configure | Configure | Configure | Configure | Configure | Configure | Configure | Configure | Configure | Configure | Configure | Configure | Configure | Configure | Configure | Open | Open | Open | Open
+E6-09e INFO downloads while blocked: blocked-J2055_2026-12-17.zip, blocked-J2055_2026-12-17.zip, blocked-J2055_2026-12-17.zip, blocked-J2055_2026-12-17.zip, blocked-J2055_2026-12-17.zip, blocked-J2055_2026-12-17.zip, blocked-J2055_2026-12-17.zip
+E6-09e PASS No .mpr leaves the Output tab by any button while an error stands
+E6-09f PASS No console errors
+### e6-10-part-designer.mjs
+E6-10a PASS New part opens in the designer with its outline :: 600 x 400 x 19
+E6-10b PASS Typing Length "30 1/2" (Enter) and Width "18" (Tab) resizes the part and its outline :: part 774.6999999999999 x 457.2; outline 774.6999999999999 x 457.2
+E6-10c PASS Rectangle by typed points "4,4" then "10 1/2,8" is drawn in inches :: entities 2; x 101.6..266.7
+E6-10d PASS Circle by typed centre "20,9" and radius "2" is drawn in inches :: {"t":"circle","c":{"x":508,"y":228.6},"r":50.799999999999955}
+E6-10e PASS Designer Undo removes the circle and Redo brings it back :: 2 then 3 entities
+E6-10f INFO ops after Profile with nothing selected: [{"kind":"profile","name":"Profile","src":["m0wR_dZk"]}]
+E6-10f PASS Add operation -> Profile with nothing selected makes a profile of the outline :: 1 ops
+E6-10g INFO ops: ["pocket:Pocket","drill:Drill","profile:Profile"]
+E6-10g INFO designer messages: Click or drag to select | Toolpaths | Uses the outline / all holes when nothing is selected | Sort by tool | Use selection | Accept toolpath
+E6-10g INFO mm text in the designer (inch shop): T101 Compression cutter Z2 12 mm (cut-out) · 1/4" | T101 Compression cutter Z2 12 mm (cut-out) · through | No vertical drill D101.6 within ±0.1 mm in the tool table.
+E6-10h[Simulate] PASS Designer dialog "Simulate" fits 1440x900 :: box 144,18,1296,882
+E6-10i[Simulate] PASS Escape closes the "Simulate" dialog
+E6-10h[Program] PASS Designer dialog "Program" fits 1440x900 :: box 272,289,1168,611
+E6-10h INFO Program dialog says: Custom-part output is off (Machine & tools → Custom-part features), so the job’s MPR export is blocked for parts with machining. This preview is for checking only. Tool numbers are placeholders.
+E6-10i[Program] PASS Escape closes the "Program" dialog
+E6-10h[Hardware] PASS Designer dialog "Hardware" fits 1440x900 :: box 336,229,1104,671
+E6-10i[Hardware] PASS Escape closes the "Hardware" dialog
+E6-10h INFO "3D view" opened no dialog
+E6-10j PASS Reload keeps the part, its shapes and its operations
+E6-10k PASS No console errors in the designer
+### e6-11-batch.mjs
+E6-11a INFO mm shop (875 ms): Run a list now | Pick a CSV and the DXF drawings it names. Every order is nested and written to one zip. | batch-example-mm.csv | 1 drawing: sign.dxf | Run | Cancel | Save outputs (.zip) | Clear | batch-example-mm.csv: 1 order, 4 rows, 1 fitting | K2041: nesting 8 parts | K2041: blocked by 4 error(s); report only | Order	Result	Sheets	Parts	Files | K2041	Blocked by checks | Custom part #5 Sign blank: 2 machining operation(s) are not written to MPR because custom-part MPR output is off (Machine > Features). Only its cut-out would be cut. | Custom part #6 Pantry door: 3 machining operation(s) are not written to MPR because custom-part MPR output is off (Machine > Features). Only its cut-out wo
+E6-11a INFO zip: K2041_20261217-1311/, K2041_20261217-1311/K2041_report.txt
+E6-11a PASS mm shop: the Example list runs and gives an outputs ZIP :: 2 files
+E6-11b INFO inch shop (356 ms): Run a list now | Pick a CSV and the DXF drawings it names. Every order is nested and written to one zip. | batch-example-in.csv | 1 drawing: sign.dxf | Run | Cancel | Save outputs (.zip) | Clear | batch-example-in.csv: 1 order, 4 rows, 1 fitting | K2041: nesting 8 parts | K2041: blocked by 8 error(s); report only | Order	Result	Sheets	Parts	Files | K2041	Blocked by checks | Part K2041-001 could not be nested: 762" x 304-13/16" does not fit the usable sheet area 143-1/4" x 59-3/16" | Part K2041-002 could not be nested: 762" x 304-13/16" does not fit the usable sheet area 143-1/4" x 59-3/16" | Part K2041-003 could not be nested: 762" x 304-13/16" does not fit the usable sheet area 143-1/4" x 59-3/16" | 	1	8	K2041_report.txt | 
+E6-11b INFO zip: K2041_20261217-1311/, K2041_20261217-1311/K2041_report.txt
+E6-11b INFO inch shop example row 1: K2041,Weinreb,,1,Pantry shelf,part,,,MDF18,762,304.8,4,no,,,,,,,,,
+E6-11b FAIL Inch shop: the app's own Example list gives the same parts and sheets as in a mm shop (its lengths are read in the unit it was written in) :: inch: 8 parts| vs mm: 8 parts|
+E6-11c PASS recorded
+E6-11d INFO adversarial (329 ms): Run a list now | Pick a CSV and the DXF drawings it names. Every order is nested and written to one zip. | batch-bad.csv | Add the DXF files in the same pick | Run | Cancel | Save outputs (.zip) | Clear | batch-bad.csv: 3 orders, 4 rows, 4 row problem(s) | A-1: nesting 3 parts | A-1: blocked by 1 error(s); report only | B/2 ..\evil: nesting 1 parts | B/2 ..\evil: blocked by 1 error(s); report only | C-3: nesting 3 parts | C-3: 1 sheet, 5 files | Row 3: Width "0" is not a length. | Row 4: Length "-200" is not a length. | Row 6: Length "abc" is not a length. | Row 7: Material "NOPE99" is not in the library. | Order	Result	Sheets	Parts	Files | A-1	Blocked by checks | Part A-1-003 could not be nested: 99999 x 300 does not fit the usable sheet area 3638 x 1504 | 	1	3	A-1_report.txt | B/2 ..\evil	Blocked by checks | Part B/2 ..\evil-001 could not be nested: Material not in library | 	0	1	B-2-evil_report.txt | C-3	Programs written	1	3	C-3_S01_MDF18.mpr, C-3_labels_100x70.pdf, C-3_sheet-maps.pdf, C-3_cutlist.csv, C-3_bom.csv, C-3_report.txt | 
+E6-11d INFO zip: A-1_20261217-1311/, A-1_20261217-1311/A-1_report.txt, B-2-evil_20261217-1311/, B-2-evil_20261217-1311/B-2-evil_report.txt, C-3_20261217-1311/, C-3_20261217-1311/C-3_S01_MDF18.mpr, C-3_20261217-1311/C-3_labels_100x70.pdf, C-3_20261217-1311/C-3_sheet-maps.pdf, C-3_20261217-1311/C-3_cutlist.csv, C-3_20261217-1311/C-3_bom.csv, C-3_20261217-1311/C-3_report.txt
+E6-11d PASS A list with bad rows and an unknown material does not crash the page; the good order still runs
+E6-11e PASS No path in the outputs ZIP escapes its folder (order "B/2 ..\evil")
+E6-11f PASS Programs are written for the good order and not for the order with an unknown material :: C-3 mpr 1, B mpr 0
+E6-11g INFO partial order: e same pick | Run | Cancel | Save outputs (.zip) | Clear | batch-partial.csv: 1 order, 1 rows, 2 row problem(s) | P-1: nesting 2 parts | P-1: 1 sheet, 5 files | Row 3: Length "72O" is not a length. | Row 4: Length "-600" is not a length. | Order	Result	Sheets	Parts	Files | P-1	Programs written	1	2	P-1_S01_MDF18.mpr, P-1_labels_100x70.pdf, P-1_sheet-maps.pdf, P-1_cutlist.csv, P-1_bom.csv, P-1_report.txt | 
+E6-11g INFO report.txt: Cabinet Studio batch report | Source: batch-partial.csv | Order: P-1 | Run: 2026-12-17T13:11:41.701Z | Status: Programs written | Sheets: 1   Parts: 2 |  | Programs are generated, not machine-proven. Simulate each one in woodWOP before running it on the N-200. |  | Warnings: |   - Machine profile uses PLACEHOLDER tool data. Replace it with the real N-200 tool table before running any program. |   - Machine model (table, travel, tool change, spoilboard, saw and aggregate units) is PLACEHOLDER data. Confirm the real N-200 figures on the Machine page. |   - 11 value(s) this job uses are placeholders, not confirmed yet: T101 number, diameter and depth (Ø12, 42 deep); T101 shank, flute and stick-
+E6-11g PASS An order with rows that could not be read is either held back or its report says which rows are missing :: programs written: true; report mentions the skipped rows: true
+### e6-12-settings-keys.mjs
+E6-12a PASS Shop rate typed + Enter is stored :: {"shopRate":85}
+E6-12b[-10] PASS Shop rate refuses "-10" :: stored 85; field shows "85"
+E6-12b[abc] PASS Shop rate refuses "abc" :: stored 85; field shows "85"
+E6-12b[1e9999] PASS Shop rate refuses "1e9999" :: stored 85; field shows "85"
+E6-12c INFO pricing: {"shopRate":85,"minutes":{"cabinet":45}}
+E6-12c PASS Labour per cabinet typed + Tab is stored
+E6-12c INFO "1 1/2" minutes -> {"shopRate":85,"minutes":{"cabinet":1.5}}; field shows "1.5"
+E6-12d PASS Unit switch and pricing survive a reload :: units mm
+E6-12e PASS After switching to mm, cabinet sizes read in mm (no inch marks) :: 18 × 876.3 × 609.6 | 609.6 × 876.3 × 609.6
+E6-12f INFO quote labour row: Labour	3.54 h at $85.00/h
+E6-12f PASS With a shop rate set, the quote prices labour
+E6-12g PASS Escape closes Add cabinet and Change materials and changes nothing
+E6-12h INFO delete buttons: 7 labels: Delete job | Delete job | Delete job
+E6-12h INFO delete dialog: Delete J2053? | "Patel vanity" and its 2 cabinets will be removed. Exported MPR files on disk are not touched. A rolling backup of the data file is kept. | Cancel | Delete job | Close
+E6-12h PASS Deleting a job asks first
+E6-12i PASS Escape on the delete confirmation keeps the job
+E6-12j PASS No console errors
+### e6-13-labels.mjs
+E6-13p INFO filler label panel: te the stock once the sheets are cut. | Update offcut stock | 1 | 38 | 9 | 10 | 28 | 29 | 4 | 5 | X | Y | #1 | J2054-001 | F1 · Filler | Cut size | 84" × 1-3/4" | Finished | 84" × 1-13/16" | Edges | 0:1:0:0 | Banded | L2 EB-WHT-1.0 | Cut order | 1 | Turned | No | Label | back face | Scribe 1/2" on L1: trim to the wall | Label does not fit: apply to back face | Clear selection | Area and cost | Sheet 4	Area	Share	Cost | Parts (8)	44.72 ft²	74.5 %	— | Remnants kept	0.00 ft²	0.0 %	— | Scrap	15.29 ft²	25.5 %	— | Sheet	60.01 ft²		— | Part #1: 1.02 ft² · material — · share of the sheet — | Job: 8 sheets, 480.05 ft² · parts 265.08 ft² · remnants 100.55 ft² · scrap 114.42 ft² | N
+E6-13p PASS The on-screen label of a filler can be opened from the nesting view
+E6-13 INFO 348 label pages read from 4 PDFs; page sizes (mm): [(100, 70)]
+E6-13a PASS Every label page is 100 x 70 mm :: [(100, 70)]
+E6-13b PASS No label text runs off the page :: 0 pages
+E6-13c PASS No two words on a label overlap :: 0 pages
+E6-13z PASS No console errors while exporting labels
+### e6-13b-labels-long.mjs
+E6-13L INFO 183 label pages read from 3 PDFs; page sizes (mm): [(100, 70)]
+E6-13La PASS Every label page is 100 x 70 mm :: [(100, 70)]
+E6-13Lb PASS No label text runs off the page :: 0 pages
+E6-13Lc PASS No two words on a label overlap :: 0 pages
+### e6-14-doors.mjs
+E6-14a PASS Doors dialog fits 1440x900 (controls in its own scrolling column aside) :: box 272,66,1168,835; off-screen: 
+E6-14 INFO door fields: Name | Width | Height | Quantity | Thickness | Material | Hinges | Pull | Pull at | Stile width | Rail width | Panel recess depth | Hinge from door end | Pull from hinge-free edge | Pull from door end
+E6-14b[12x42] PASS Door preview for 12" x 42" keeps its proportions (w/h 0.286) :: drawn 65 x 229 px = 0.286; caption "12" wide × 42" high, seen from the front (cut lying with its"
+E6-14b[30x15] PASS Door preview for 30" x 15" keeps its proportions (w/h 2.000) :: drawn 413 x 206 px = 2.000; caption "30" wide × 15" high, seen from the front (cut lying with its"
+E6-14b[15 1/2x30 1/4] PASS Door preview for 15 1/2" x 30 1/4" keeps its proportions (w/h 0.512) :: drawn 117 x 229 px = 0.512; caption "15-1/2" wide × 30-1/4" high, seen from the front (cut lying "
+E6-14c INFO mm text in the Doors dialog (inch shop): 
+E6-14d PASS No console errors
+### e6-15-fill-layout.mjs
+E6-15a INFO PB18-WHT (18 mm) thickness field shows "11/16"" in an inch shop
+E6-15a FAIL Retyping the thickness exactly as the field shows it (11/16) does not change an 18 mm board :: stored 17.4625 mm; field then showed "11/16""; jobs prompt: true
+E6-15a2 PASS No console errors
+E6-15b[121 3/16] PASS Room 121 3/16 wide: after "Fill gap: one filler 3/16"" nothing runs past a wall and no gap is left :: room 3078.162 mm; alert ""; gaps left: ; fillers: F1 3.2913", F2 0.1875"
+E6-15b[120.3] PASS Room 120.3 wide: after "Shrink F1 to 2-9/16" to fit" nothing runs past a wall and no gap is left :: room 3055.620 mm; alert ""; gaps left: ; fillers: F1 2.5913"
+E6-15b[3075 mm] PASS Room 3075 mm wide: after "Fill gap: one filler 1/16"" nothing runs past a wall and no gap is left :: room 3075.000 mm; alert ""; gaps left: ; fillers: F1 3.2913", F2 0.0630"
+E6-15b[119 31/32] PASS Room 119 31/32 wide: after "Shrink F1 to 2-1/4" to fit" nothing runs past a wall and no gap is left :: room 3047.206 mm; alert ""; gaps left: ; fillers: F1 2.2601"
+E6-15c INFO layout editor buttons: Custom parts | Cut list | Nesting | Quote | Output | Sheet 1 (5) | Sheet 2 (12) | Sheet 3 (15) | Turn | End for end | New sheet | Undo | Load nest list | Save nest list | Cancel | Save layout
+E6-15c PASS Saving the layout editor stores a hand layout on the job :: savedAt,sheets
+E6-15d PASS After a cabinet in a hand-saved layout changes width, the Nesting tab flags the layout :: 6 parts changed size since this layout was saved (#6, #4, #5, #7, #8, #3) and keep their place at the new size. Edit layout Re-nest automatically
+E6-15e INFO Output tab after the change: 0 errors, 8 warnings; layout lines: A4 layout with label spots and edge codes | NEST_SIZE#66 part(s) changed size since the layout was saved (#6, #4, #5, #7, #8, #3); they keep their place at the new size. Re-nest automatically, or edit the layout and save it again. | NEST_MANUALSheets laid out by hand (saved 2026-12-17 13:15). Every check below runs on the edited layout.
+E6-15e PASS The export check also says the hand layout is out of date (or has clashes) before export :: A4 layout with label spots and edge codes | NEST_SIZE#66 part(s) changed size since the layout was saved (#6, #4, #5, #7, #8, #3); they keep their place at the new size. Re-nest automatically, or edit the layout and save it again. | NEST_MANUALSheets laid out by hand (saved 2026-12-17 13:15). Every 
+E6-15f PASS No console errors
+### e6-16-tiny-filler.mjs
+E6-16 INFO offered "Fill gap: one filler 1/16""; F2 width 1.600 mm, return {"type":"filler","returnDepth":76.2,"returnSide":"left","scribe":12.7,"scribeSide":"right"}
+E6-16 INFO cut list rows for F2: PB18-WHT Filler return F1, F2 2 30-1/2" × 3" 30-1/2" × 3" × 11/16" – / – / – / –  || PB18-WHT Filler F2 1 30-1/2" × 1/2" 30-1/2" × 9/16" × 11/16" EB-WHT-1.0 / – / – / – 
+E6-16 INFO export check: 1 error, 19 warnings; lines about the sliver: CONSTRUCTIONF2 Filler: The filler is narrower (1/16") than its return board (18 mm). | SMALL_PARTS5#64Part #64 (30-1/2" x 1/2") is small; vacuum may not hold it. Set an onion skin (Machine & tools → Nesting → Onion skin) so it stays held until the last pass. | SMALL_PARTS5#65Part #65 (3" x 30-1/2") is small; vacuum may not hold it. Set an onion skin (Machine & tools → Nesting → Onion skin) so it stays held until the last pass.
+E6-16a PASS A filler 1/16" wide is not offered, or the export check stops the job that holds it :: F2 is 1.60 mm wide; export check: 1 error, 19 warnings
+### e6-17-reflow-names.mjs
+E6-17a[B3=33] PASS Back wall: B3 set to 33" wide, the run reflows with no overlap ::  alert "" notice "B3 is 3" narrower; its left end stayed where it was along the back wall. B4, B5, E2 and F1 moved 3" to the left along the back wall, so the "
+E6-17a[B3=39 1/2] PASS Back wall: B3 set to 39 1/2" wide, the run reflows with no overlap ::  alert "E2, F1 run past a wall. Move them, or re-arrange the room. Re-arrange along the back wall" notice "B3 is 6-1/2" wider; its left end stayed where it was along the back wall. B4, B5, E2 and F1 moved 6-1/2" to the right along the back wall, s"
+E6-17a[B4=21] PASS Back wall: B4 set to 21" wide, the run reflows with no overlap ::  alert "F1 runs past a wall. Move them, or re-arrange the room. Re-arrange along the back wall Shrink F1 to 2-13/16" to fit" notice "B4 is 3" narrower; its left end stayed where it was along the back wall. B5, E2 and F1 moved 3" to the left along the back wall, so the run "
+E6-17a[B5=24] PASS Back wall: B5 set to 24" wide, the run reflows with no overlap ::  alert "B5, E2, F1 run past a wall. Move them, or re-arrange the room. Re-arrange along the back wall" notice "B5 is 6" wider; its left end stayed where it was along the back wall. E2 and F1 moved 6" to the right along the back wall, so the run stays "
+E6-17a-console PASS No console errors
+E6-17b PASS A job cannot be created with an empty job number (it prefixes every file name) :: button disabled: false; jobs 1; number "J1001"
+E6-17c INFO job number "K 20/41 \"x\\.." -> zip "K-20-41-x-_2026-12-17.zip": K-20-41-x-_2026-12-17/, K-20-41-x-_2026-12-17/K-20-41-x_S01_HDF6-WHT.mpr, K-20-41-x-_2026-12-17/K-20-41-x_S02_PB18-WHT.mpr, K-20-41-x-_2026-12-17/K-20-41-x-_labels_100x70.pdf, K-20-41-x-_2026-12-17/K-20-41-x-_sheet-maps.pdf, K-20-41-x-_2026-12-17/K-20-41-x-_labels_100x70.zpl, K-20-41-x-_2026-12-17/K-20-41-x-_cutlist.csv, K-20-41-x-_2026-12-17/K-20-41-x-_bom.csv, K-20-41-x-_2026-12-17/K-20-41-x-_areas-costs.csv, K-20-41-x-_2026-12-17/K-20-41-x-_quote.pdf 9 file(s) written K-20-41-x-_2026-12-17.zip (downloaded) | Base cabinet, 2 doors added Edit
+E6-17c PASS Export file names for a job number with spaces, a slash, a quote, a backslash and dots are plain and stay in one folder :: 9 file(s) written K-20-41-x-_2026-12-17.zip (downloaded) | Base cabinet, 2 doors added Edit
+E6-17d PASS The MPR file name holds only letters, digits, "_", "-" and "." :: K-20-41-x-_2026-12-17/K-20-41-x_S01_HDF6-WHT.mpr
+E6-17g INFO job number "Küche-12": export all -> 0 files; toast: Export failed "Küche-12-006" is not a valid input for t | Base cabinet, 2 doors added Edit | 9 file(s) written K-20-41-x-_2026-12-17.zip (downloaded); warned beforehand: no
+E6-17g FAIL A job number with a non-ASCII letter (Küche-12) exports, or the export check says beforehand what is wrong :: Export failed "Küche-12-006" is not a valid input for t | Base cabinet, 2 doors added Edit | 9 file(s) written K-20-41-x-_2026-12-17.zip (downloaded)
+E6-17g INFO "MPR programs" alone for Küche-12: K-che-12_2026-12-17/, K-che-12_2026-12-17/K-che-12_S01_HDF6-WHT.mpr, K-che-12_2026-12-17/K-che-12_S02_PB18-WHT.mpr
+E6-17g INFO "Labels PDF" alone for Küche-12: 2 file(s) written K-che-12_2026-12-17.zip (downloaded) | Export failed "Küche-12-006" is not a valid input for t | Base cabinet, 2 doors added Edit | 9 file(s) written K-20-41-x-_2026-12-17.zip (downl
+E6-17e FAIL A second job with a job number already in use is refused or warned about (both write the same MPR file names) :: 2 jobs with that number; messages: Export failed
+"Küche-12-006" is not a valid input for t | 2 file(s) written
+K-che-12_2026-12-17.zip (downloaded) | Export failed
+"Küche-12-006" is not a valid i
+E6-17f PASS No console errors
+### e6-18-dialogs.mjs
+E6-18a PASS "New job" dialog: inside 1440x900 and its Create job button visible without scrolling :: box 528,271,912,630; hidden: none; dialog scrolls by 0 px
+E6-18b PASS "Add cabinet" dialog: inside 1440x900 and its Close button visible without scrolling :: box 384,134,1056,766; hidden: none; dialog scrolls by 0 px
+E6-18c FAIL "Edit material" dialog: inside 1440x900 and its Save button visible without scrolling :: box 464,45,976,855; hidden: Save; dialog scrolls by 145 px
+E6-18d PASS "Edit edgeband" dialog: inside 1440x900 and its Save button visible without scrolling :: box 464,139,976,761; hidden: none; dialog scrolls by 0 px
+E6-18e PASS "Edit hardware" dialog: inside 1440x900 and its Save button visible without scrolling :: box 464,212,976,688; hidden: none; dialog scrolls by 0 px
+E6-18f PASS "Import CSV / XLSX" dialog: inside 1440x900 and its Cancel / Import rows / Close button visible without scrolling :: box 336,316,1104,584; hidden: none; dialog scrolls by 0 px
+E6-18 INFO Machine page buttons: Reset to placeholder | Tool data in operations | Export tools | Import tools | Configure | Mark as confirmed | Configure | Mark as confirmed | Configure | Mark as confirmed | Configure | Mark as confirmed | Configure | Mark as confirmed | Configure | Mark as confirmed | Configure | Mark as confirmed | Configure | Mark as confirmed | Configure | Mark as confirmed | Configure | Mark as confirmed | Show all 73 | Other machine | Copy of the main machine | Add and edit | HOMAG | By diameter (DU) – machine picks spindle
+E6-18g PASS "Import drawing" dialog: inside 1440x900 and its Cancel / Close button visible without scrolling :: box 336,79,1104,821; hidden: none; dialog scrolls by 0 px
+E6-18h PASS "Draft from customer drawing" dialog: inside 1440x900 and its Close button visible without scrolling :: box 464,291,976,609; hidden: none; dialog scrolls by 0 px
+E6-18i PASS "Read a program" dialog: inside 1440x900 and its Close button visible without scrolling :: box 336,380,1104,520; hidden: none; dialog scrolls by 0 px
+E6-18z PASS No console errors

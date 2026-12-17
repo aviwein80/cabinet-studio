@@ -1,0 +1,33 @@
+// E2-UI-01: LenInput commits on blur even when the text was not edited (inch shop rounds the stored mm).
+// Loads the built app from file:// (no server). Read-only on the product.
+const { chromium } = require('playwright')
+const path = require('node:path')
+const shot = (p, n) => p.screenshot({ path: path.resolve(__dirname, n) })
+;(async () => {
+const browser = await chromium.launch({ args: ['--allow-file-access-from-files'] })
+const page = await browser.newPage({ viewport: { width: 1440, height: 900 } })
+page.on('pageerror', (e) => console.log('PAGEERROR', e.message))
+await page.goto('file://' + path.resolve(__dirname, '../../../dist/index.html'))
+await page.waitForTimeout(1500)
+const holders = () => page.evaluate(() => JSON.stringify(JSON.parse(localStorage.getItem('cabinet-studio-data-v1')).machine.holders[0].profile))
+await page.getByText('Inches', { exact: true }).click()
+await page.getByText('Machine & tools', { exact: true }).first().click()
+await page.waitForTimeout(800)
+await page.getByRole('button', { name: 'Edit', exact: true }).first().click()
+await page.waitForTimeout(400)
+const before = await holders()
+const field = page.locator('input[aria-label="Radius 1"]')
+console.log('shown before:', await field.inputValue())
+// focus the field and leave it with Tab WITHOUT typing anything
+await field.focus()
+await page.keyboard.press('Tab')
+await page.waitForTimeout(1500)
+const after = await holders()
+console.log('stored before:', before)
+console.log('stored after :', after)
+console.log('shown after:', await field.inputValue())
+await shot(page, 'leninput-drift.png')
+console.log(before === after ? 'PASS: value unchanged by focus+Tab' : 'FAIL: stored millimetres changed by only tabbing through the field')
+process.exitCode = before === after ? 0 : 1
+await browser.close()
+})()

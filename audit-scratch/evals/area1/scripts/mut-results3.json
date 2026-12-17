@@ -1,0 +1,90 @@
+{
+ "base": {
+  "total": 41,
+  "failed": [
+   "E1-40",
+   "E1-41",
+   "E1-42",
+   "E1-43",
+   "E1-44",
+   "E1-45",
+   "E1-46",
+   "E1-47",
+   "E1-48",
+   "E1-25",
+   "E1-52",
+   "E1-53",
+   "E1-54",
+   "E1-15"
+  ]
+ },
+ "M9": {
+  "what": "horizontal drill Z not measured from the top face",
+  "total": 41,
+  "newlyFailing": []
+ },
+ "V1": {
+  "what": "OUT_OF_SHEET (part placement) removed",
+  "total": 41,
+  "newlyFailing": []
+ },
+ "V6": {
+  "what": "OP_OUTSIDE (hole) removed",
+  "total": 41,
+  "newlyFailing": [
+   "E1-32"
+  ]
+ },
+ "V7": {
+  "what": "DEPTH (through hole past spoilboard) removed",
+  "total": 41,
+  "newlyFailing": []
+ },
+ "V9": {
+  "what": "THIN_FLOOR removed",
+  "total": 41,
+  "newlyFailing": []
+ },
+ "V12": {
+  "what": "DEPTH_SPOILBOARD (cut-out) removed",
+  "total": 41,
+  "newlyFailing": []
+ },
+ "V13": {
+  "what": "DEPTH (cut-out deeper than the tool reach) removed",
+  "total": 41,
+  "newlyFailing": [
+   "E1-34"
+  ]
+ },
+ "V14": {
+  "what": "DEPTH_SPOILBOARD (machine through depth) removed",
+  "total": 41,
+  "newlyFailing": []
+ },
+ "V17": {
+  "what": "OUT_OF_SHEET (cut-out outline leaves the sheet) removed",
+  "total": 41,
+  "newlyFailing": []
+ },
+ "V21": {
+  "what": "OP_HITS_NEIGHBOUR (groove run-out) removed",
+  "total": 41,
+  "newlyFailing": []
+ },
+ "V22": {
+  "what": "TOOL_MISSING (cut-out router not in table) removed",
+  "total": 41,
+  "newlyFailing": []
+ },
+ "V23": {
+  "what": "OUT_OF_SHEET (groove outside the sheet) removed",
+  "total": 41,
+  "newlyFailing": []
+ },
+ "P3": {
+  "what": "3D MPR output on regardless of the switch",
+  "total": 41,
+  "newlyFailing": []
+ }
+}

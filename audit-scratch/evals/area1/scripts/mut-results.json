@@ -1,0 +1,859 @@
+{
+ "W1": {
+  "id": "W1",
+  "file": "src/core/mpr/writer.ts",
+  "line": 72,
+  "what": "vertical drill: XA and YA swapped",
+  "status": "killed",
+  "failedTests": 15,
+  "suiteErr": 0,
+  "files": [
+   "cam-golden.test.ts",
+   "cam-native.test.ts",
+   "mpr.test.ts",
+   "nest-flip.test.ts",
+   "program-read.test.ts",
+   "stage2-exit.test.ts"
+  ],
+  "first": [
+   "cam-golden.test.ts > ref01 Rectangle with four holes",
+   "cam-golden.test.ts > ref04 Adjustable shelf side with 32 mm rows"
+  ],
+  "total": 345
+ },
+ "W2": {
+  "id": "W2",
+  "file": "src/core/mpr/writer.ts",
+  "line": 74,
+  "what": "vertical drill: through/blind mode swapped (LSL<->LS)",
+  "status": "killed",
+  "failedTests": 8,
+  "suiteErr": 0,
+  "files": [
+   "cam-golden.test.ts",
+   "mpr.test.ts"
+  ],
+  "first": [
+   "cam-golden.test.ts > ref01 Rectangle with four holes",
+   "cam-golden.test.ts > ref04 Adjustable shelf side with 32 mm rows"
+  ],
+  "total": 345
+ },
+ "W3": {
+  "id": "W3",
+  "file": "src/core/mpr/writer.ts",
+  "line": 75,
+  "what": "vertical drill: depth TI + 1 mm",
+  "status": "killed",
+  "failedTests": 13,
+  "suiteErr": 0,
+  "files": [
+   "cam-golden.test.ts",
+   "cam-native.test.ts",
+   "mpr.test.ts",
+   "nest-flip.test.ts",
+   "program-read.test.ts"
+  ],
+  "first": [
+   "cam-golden.test.ts > ref01 Rectangle with four holes",
+   "cam-golden.test.ts > ref04 Adjustable shelf side with 32 mm rows"
+  ],
+  "total": 345
+ },
+ "W4": {
+  "id": "W4",
+  "file": "src/core/mpr/writer.ts",
+  "line": 61,
+  "what": "DU writes the hole diameter, not the matched drill (Polish-1 fix undone)",
+  "status": "killed",
+  "failedTests": 1,
+  "suiteErr": 0,
+  "files": [
+   "polish-1.test.ts"
+  ],
+  "first": [
+   "polish-1.test.ts > 8-9: the cabinet MPR asks for the matched drill (DU=8) and the checker says which drill was matched"
+  ],
+  "total": 289
+ },
+ "W5": {
+  "id": "W5",
+  "file": "src/core/mpr/writer.ts",
+  "line": 202,
+  "what": "cut-out radius compensation side swapped (WRKL<->WRKR)",
+  "status": "killed",
+  "failedTests": 2,
+  "suiteErr": 0,
+  "files": [
+   "nest-shared.test.ts",
+   "stage2-exit.test.ts"
+  ],
+  "first": [
+   "nest-shared.test.ts > sample kitchen: measured cut length at least 15 % shorter, part sizes and places unchanged, checks clean",
+   "stage2-exit.test.ts > parallel finishing: simulated without gouges or collisions; the panel round the relief is untouched; the export checker and the program read back agree"
+  ],
+  "total": 36
+ },
+ "W6": {
+  "id": "W6",
+  "file": "src/core/mpr/writer.ts",
+  "line": 213,
+  "what": "cut-out ZA sign flipped (stops above the underside)",
+  "status": "killed",
+  "failedTests": 1,
+  "suiteErr": 0,
+  "files": [
+   "mpr.test.ts"
+  ],
+  "first": [
+   "mpr.test.ts > single base cabinet, router-pocket grooves, drills by diameter"
+  ],
+  "total": 302
+ },
+ "W7": {
+  "id": "W7",
+  "file": "src/core/mpr/writer.ts",
+  "line": 314,
+  "what": "header INCH=\"1\"",
+  "status": "killed",
+  "failedTests": 1,
+  "suiteErr": 0,
+  "files": [
+   "mpr.test.ts"
+  ],
+  "first": [
+   "mpr.test.ts > single base cabinet, router-pocket grooves, drills by diameter"
+  ],
+  "total": 78
+ },
+ "W8": {
+  "id": "W8",
+  "file": "src/core/mpr/writer.ts",
+  "line": 330,
+  "what": "_BSX written from the sheet width",
+  "status": "killed",
+  "failedTests": 1,
+  "suiteErr": 0,
+  "files": [
+   "mpr.test.ts"
+  ],
+  "first": [
+   "mpr.test.ts > single base cabinet, router-pocket grooves, drills by diameter"
+  ],
+  "total": 35
+ },
+ "W9": {
+  "id": "W9",
+  "file": "src/core/mpr/writer.ts",
+  "line": 206,
+  "what": "cut-out tool number + 1",
+  "status": "killed",
+  "failedTests": 1,
+  "suiteErr": 0,
+  "files": [
+   "mpr.test.ts"
+  ],
+  "first": [
+   "mpr.test.ts > single base cabinet, router-pocket grooves, drills by diameter"
+  ],
+  "total": 33
+ },
+ "W10": {
+  "id": "W10",
+  "file": "src/core/mpr/writer.ts",
+  "line": 203,
+  "what": "cut-out stops one element early (outline not closed)",
+  "status": "killed",
+  "failedTests": 1,
+  "suiteErr": 0,
+  "files": [
+   "mpr.test.ts"
+  ],
+  "first": [
+   "mpr.test.ts > single base cabinet, router-pocket grooves, drills by diameter"
+  ],
+  "total": 53
+ },
+ "W11": {
+  "id": "W11",
+  "file": "src/core/mpr/writer.ts",
+  "line": 112,
+  "what": "pocket LA/BR swapped",
+  "status": "killed",
+  "failedTests": 1,
+  "suiteErr": 0,
+  "files": [
+   "mpr.test.ts"
+  ],
+  "first": [
+   "mpr.test.ts > single base cabinet, router-pocket grooves, drills by diameter"
+  ],
+  "total": 39
+ },
+ "W12": {
+  "id": "W12",
+  "file": "src/core/mpr/writer.ts",
+  "line": 419,
+  "what": "line ends LF instead of CRLF",
+  "status": "killed",
+  "failedTests": 1,
+  "suiteErr": 0,
+  "files": [
+   "mpr.test.ts"
+  ],
+  "first": [
+   "mpr.test.ts > single base cabinet, router-pocket grooves, drills by diameter"
+  ],
+  "total": 39
+ },
+ "W13": {
+  "id": "W13",
+  "file": "src/core/mpr/writer.ts",
+  "line": 115,
+  "what": "pocket depth TI + 1 mm",
+  "status": "killed",
+  "failedTests": 1,
+  "suiteErr": 0,
+  "files": [
+   "mpr.test.ts"
+  ],
+  "first": [
+   "mpr.test.ts > single base cabinet, router-pocket grooves, drills by diameter"
+  ],
+  "total": 74
+ },
+ "M1": {
+  "id": "M1",
+  "file": "src/core/machining.ts",
+  "line": 525,
+  "what": "through hole depth = thickness MINUS through depth",
+  "status": "killed",
+  "failedTests": 1,
+  "suiteErr": 0,
+  "files": [
+   "mpr.test.ts"
+  ],
+  "first": [
+   "mpr.test.ts > single base cabinet, router-pocket grooves, drills by diameter"
+  ],
+  "total": 85
+ },
+ "M2": {
+  "id": "M2",
+  "file": "src/core/machining.ts",
+  "line": 612,
+  "what": "cut-out za = +throughDepth (not through)",
+  "status": "killed",
+  "failedTests": 1,
+  "suiteErr": 0,
+  "files": [
+   "mpr.test.ts"
+  ],
+  "first": [
+   "mpr.test.ts > single base cabinet, router-pocket grooves, drills by diameter"
+  ],
+  "total": 58
+ },
+ "M3": {
+  "id": "M3",
+  "file": "src/core/machining.ts",
+  "line": 400,
+  "what": "rotated placement mirrored",
+  "status": "killed",
+  "failedTests": 1,
+  "suiteErr": 0,
+  "files": [
+   "mpr.test.ts"
+  ],
+  "first": [
+   "mpr.test.ts > single base cabinet, router-pocket grooves, drills by diameter"
+  ],
+  "total": 74
+ },
+ "M4": {
+  "id": "M4",
+  "file": "src/core/machining.ts",
+  "line": 398,
+  "what": "half-turn placement: X not turned",
+  "status": "survived",
+  "failedTests": 0,
+  "suiteErr": 0,
+  "files": [],
+  "first": [],
+  "total": 345
+ },
+ "M5": {
+  "id": "M5",
+  "file": "src/core/machining.ts",
+  "line": 385,
+  "what": "findDrill ignores the tolerance (nearest drill of any diameter)",
+  "status": "killed",
+  "failedTests": 1,
+  "suiteErr": 0,
+  "files": [
+   "polish-1.test.ts"
+  ],
+  "first": [
+   "polish-1.test.ts > 8: a hole takes the nearest drill within the tolerance (0.1 mm by default), never outside it"
+  ],
+  "total": 264
+ },
+ "M6": {
+  "id": "M6",
+  "file": "src/core/machining.ts",
+  "line": 381,
+  "what": "findDrill ignores the drill reach (max depth)",
+  "status": "killed",
+  "failedTests": 1,
+  "suiteErr": 0,
+  "files": [
+   "polish-1.test.ts"
+  ],
+  "first": [
+   "polish-1.test.ts > 8: a hole takes the nearest drill within the tolerance (0.1 mm by default), never outside it"
+  ],
+  "total": 33
+ },
+ "M7": {
+  "id": "M7",
+  "file": "src/core/machining.ts",
+  "line": 605,
+  "what": "cut-out direction reversed",
+  "status": "killed",
+  "failedTests": 1,
+  "suiteErr": 0,
+  "files": [
+   "mpr.test.ts"
+  ],
+  "first": [
+   "mpr.test.ts > single base cabinet, router-pocket grooves, drills by diameter"
+  ],
+  "total": 325
+ },
+ "M8": {
+  "id": "M8",
+  "file": "src/core/machining.ts",
+  "line": 576,
+  "what": "open groove gets no run-out past the edge",
+  "status": "killed",
+  "failedTests": 1,
+  "suiteErr": 0,
+  "files": [
+   "mpr.test.ts"
+  ],
+  "first": [
+   "mpr.test.ts > single base cabinet, router-pocket grooves, drills by diameter"
+  ],
+  "total": 69
+ },
+ "M9": {
+  "id": "M9",
+  "file": "src/core/machining.ts",
+  "line": 547,
+  "what": "horizontal drill Z not measured from the top face",
+  "status": "survived",
+  "failedTests": 0,
+  "suiteErr": 0,
+  "files": [],
+  "first": [],
+  "total": 345
+ },
+ "M10": {
+  "id": "M10",
+  "file": "src/core/machining.ts",
+  "line": 622,
+  "what": "horizontal drilling written without a horizontal unit",
+  "status": "killed",
+  "failedTests": 1,
+  "suiteErr": 0,
+  "files": [
+   "kitchen-2.test.ts"
+  ],
+  "first": [
+   "kitchen-2.test.ts > the cut list, nesting and labels carry every new part with its size, edges and grain"
+  ],
+  "total": 150
+ },
+ "M11": {
+  "id": "M11",
+  "file": "src/core/machining.ts",
+  "line": 362,
+  "what": "default drill tolerance 0.1 -> 0.5 mm",
+  "status": "killed",
+  "failedTests": 1,
+  "suiteErr": 0,
+  "files": [
+   "polish-1.test.ts"
+  ],
+  "first": [
+   "polish-1.test.ts > 8: a hole takes the nearest drill within the tolerance (0.1 mm by default), never outside it"
+  ],
+  "total": 247
+ },
+ "M12": {
+  "id": "M12",
+  "file": "src/core/machining.ts",
+  "line": 382,
+  "what": "exact drill match loosened 0.01 -> 0.6 mm",
+  "status": "killed",
+  "failedTests": 1,
+  "suiteErr": 0,
+  "files": [
+   "polish-1.test.ts"
+  ],
+  "first": [
+   "polish-1.test.ts > 8: a hole takes the nearest drill within the tolerance (0.1 mm by default), never outside it"
+  ],
+  "total": 38
+ },
+ "M13": {
+  "id": "M13",
+  "file": "src/core/machining.ts",
+  "line": 484,
+  "what": "custom-part machining reported as written with the switch off",
+  "status": "killed",
+  "failedTests": 1,
+  "suiteErr": 0,
+  "files": [
+   "cam-native.test.ts"
+  ],
+  "first": [
+   "cam-native.test.ts > off by default: only the cut-out is written and CAM_OUTPUT_OFF blocks MPR export"
+  ],
+  "total": 272
+ },
+ "V1": {
+  "id": "V1",
+  "file": "src/core/validator.ts",
+  "line": 188,
+  "what": "OUT_OF_SHEET (part placement) removed",
+  "status": "survived",
+  "failedTests": 0,
+  "suiteErr": 0,
+  "files": [],
+  "first": [],
+  "total": 345
+ },
+ "V2": {
+  "id": "V2",
+  "file": "src/core/validator.ts",
+  "line": 190,
+  "what": "THICKNESS removed",
+  "status": "killed",
+  "failedTests": 1,
+  "suiteErr": 0,
+  "files": [
+   "kitchen-3.test.ts"
+  ],
+  "first": [
+   "kitchen-3.test.ts > the L parts nest once each with their inside-edge banding, cut and labelled; the MPR cuts the L"
+  ],
+  "total": 265
+ },
+ "V3": {
+  "id": "V3",
+  "file": "src/core/validator.ts",
+  "line": 193,
+  "what": "GRAIN removed",
+  "status": "killed",
+  "failedTests": 1,
+  "suiteErr": 0,
+  "files": [
+   "nest-manual.test.ts"
+  ],
+  "first": [
+   "nest-manual.test.ts > edits are re-validated: overlap, too close for the tool, closer than the spacing, off the sheet, against the grain"
+  ],
+  "total": 296
+ },
+ "V4": {
+  "id": "V4",
+  "file": "src/core/validator.ts",
+  "line": 227,
+  "what": "OVERLAP removed",
+  "status": "killed",
+  "failedTests": 1,
+  "suiteErr": 0,
+  "files": [
+   "nest-manual.test.ts"
+  ],
+  "first": [
+   "nest-manual.test.ts > edits are re-validated: overlap, too close for the tool, closer than the spacing, off the sheet, against the grain"
+  ],
+  "total": 58
+ },
+ "V5": {
+  "id": "V5",
+  "file": "src/core/validator.ts",
+  "line": 228,
+  "what": "SPACING removed",
+  "status": "killed",
+  "failedTests": 1,
+  "suiteErr": 0,
+  "files": [
+   "nest-manual.test.ts"
+  ],
+  "first": [
+   "nest-manual.test.ts > edits are re-validated: overlap, too close for the tool, closer than the spacing, off the sheet, against the grain"
+  ],
+  "total": 33
+ },
+ "V6": {
+  "id": "V6",
+  "file": "src/core/validator.ts",
+  "line": 255,
+  "what": "OP_OUTSIDE (hole) removed",
+  "status": "survived",
+  "failedTests": 0,
+  "suiteErr": 0,
+  "files": [],
+  "first": [],
+  "total": 345
+ },
+ "V7": {
+  "id": "V7",
+  "file": "src/core/validator.ts",
+  "line": 257,
+  "what": "DEPTH (through hole past spoilboard) removed",
+  "status": "survived",
+  "failedTests": 0,
+  "suiteErr": 0,
+  "files": [],
+  "first": [],
+  "total": 345
+ },
+ "V8": {
+  "id": "V8",
+  "file": "src/core/validator.ts",
+  "line": 259,
+  "what": "DEPTH (blind hole breaks through) removed",
+  "status": "killed",
+  "failedTests": 1,
+  "suiteErr": 0,
+  "files": [
+   "validator.test.ts"
+  ],
+  "first": [
+   "validator.test.ts > flags blind holes that would break through"
+  ],
+  "total": 318
+ },
+ "V9": {
+  "id": "V9",
+  "file": "src/core/validator.ts",
+  "line": 261,
+  "what": "THIN_FLOOR removed",
+  "status": "survived",
+  "failedTests": 0,
+  "suiteErr": 0,
+  "files": [],
+  "first": [],
+  "total": 345
+ },
+ "V10": {
+  "id": "V10",
+  "file": "src/core/validator.ts",
+  "line": 253,
+  "what": "TOOL_MISSING (vertical drill) removed",
+  "status": "killed",
+  "failedTests": 1,
+  "suiteErr": 0,
+  "files": [
+   "polish-1.test.ts"
+  ],
+  "first": [
+   "polish-1.test.ts > 8: outside the tolerance the hole is refused, never matched silently"
+  ],
+  "total": 253
+ },
+ "V11": {
+  "id": "V11",
+  "file": "src/core/validator.ts",
+  "line": 151,
+  "what": "DRILL_TOLERANCE removed",
+  "status": "killed",
+  "failedTests": 1,
+  "suiteErr": 0,
+  "files": [
+   "polish-1.test.ts"
+  ],
+  "first": [
+   "polish-1.test.ts > 9: a custom part with T203 picked for a 5/16 in hole writes DU=8; a drill outside the tolerance blocks the export"
+  ],
+  "total": 33
+ },
+ "V12": {
+  "id": "V12",
+  "file": "src/core/validator.ts",
+  "line": 336,
+  "what": "DEPTH_SPOILBOARD (cut-out) removed",
+  "status": "survived",
+  "failedTests": 0,
+  "suiteErr": 0,
+  "files": [],
+  "first": [],
+  "total": 345
+ },
+ "V13": {
+  "id": "V13",
+  "file": "src/core/validator.ts",
+  "line": 338,
+  "what": "DEPTH (cut-out deeper than the tool reach) removed",
+  "status": "survived",
+  "failedTests": 0,
+  "suiteErr": 0,
+  "files": [],
+  "first": [],
+  "total": 345
+ },
+ "V14": {
+  "id": "V14",
+  "file": "src/core/validator.ts",
+  "line": 97,
+  "what": "DEPTH_SPOILBOARD (machine through depth) removed",
+  "status": "survived",
+  "failedTests": 0,
+  "suiteErr": 0,
+  "files": [],
+  "first": [],
+  "total": 345
+ },
+ "V15": {
+  "id": "V15",
+  "file": "src/core/validator.ts",
+  "line": 175,
+  "what": "OFF_TABLE removed",
+  "status": "killed",
+  "failedTests": 1,
+  "suiteErr": 0,
+  "files": [
+   "kitchen-2.test.ts"
+  ],
+  "first": [
+   "kitchen-2.test.ts > 8: export-check sizes follow the inch switch (SMALL_PART, off-table sheets, construction sizes); mm stays as it was"
+  ],
+  "total": 176
+ },
+ "V16": {
+  "id": "V16",
+  "file": "src/core/validator.ts",
+  "line": 272,
+  "what": "DEPTH (groove cuts through) removed",
+  "status": "killed",
+  "failedTests": 1,
+  "suiteErr": 0,
+  "files": [
+   "validator.test.ts"
+  ],
+  "first": [
+   "validator.test.ts > flags grooves deeper than the material"
+  ],
+  "total": 318
+ },
+ "V17": {
+  "id": "V17",
+  "file": "src/core/validator.ts",
+  "line": 340,
+  "what": "OUT_OF_SHEET (cut-out outline leaves the sheet) removed",
+  "status": "survived",
+  "failedTests": 0,
+  "suiteErr": 0,
+  "files": [],
+  "first": [],
+  "total": 345
+ },
+ "V18": {
+  "id": "V18",
+  "file": "src/core/validator.ts",
+  "line": 109,
+  "what": "NOT_NESTED downgraded to a warning",
+  "status": "killed",
+  "failedTests": 1,
+  "suiteErr": 0,
+  "files": [
+   "validator.test.ts"
+  ],
+  "first": [
+   "validator.test.ts > reports parts that cannot be nested"
+  ],
+  "total": 323
+ },
+ "V19": {
+  "id": "V19",
+  "file": "src/core/validator.ts",
+  "line": 483,
+  "what": "CAM_OUTPUT_OFF removed",
+  "status": "killed",
+  "failedTests": 1,
+  "suiteErr": 0,
+  "files": [
+   "stage2-exit.test.ts"
+  ],
+  "first": [
+   "stage2-exit.test.ts > parallel finishing: simulated without gouges or collisions; the panel round the relief is untouched; the export checker and the program read back agree"
+  ],
+  "total": 88
+ },
+ "V20": {
+  "id": "V20",
+  "file": "src/core/validator.ts",
+  "line": 121,
+  "what": "NEST_SIZE removed",
+  "status": "killed",
+  "failedTests": 1,
+  "suiteErr": 0,
+  "files": [
+   "polish-3.test.ts"
+  ],
+  "first": [
+   "polish-3.test.ts > 8: a hand-saved layout flags parts that changed size since (as it flags a material change) and offers the automatic nest"
+  ],
+  "total": 24
+ },
+ "V21": {
+  "id": "V21",
+  "file": "src/core/validator.ts",
+  "line": 278,
+  "what": "OP_HITS_NEIGHBOUR (groove run-out) removed",
+  "status": "survived",
+  "failedTests": 0,
+  "suiteErr": 0,
+  "files": [],
+  "first": [],
+  "total": 345
+ },
+ "V22": {
+  "id": "V22",
+  "file": "src/core/validator.ts",
+  "line": 91,
+  "what": "TOOL_MISSING (cut-out router not in table) removed",
+  "status": "survived",
+  "failedTests": 0,
+  "suiteErr": 0,
+  "files": [],
+  "first": [],
+  "total": 345
+ },
+ "V23": {
+  "id": "V23",
+  "file": "src/core/validator.ts",
+  "line": 274,
+  "what": "OUT_OF_SHEET (groove outside the sheet) removed",
+  "status": "survived",
+  "failedTests": 0,
+  "suiteErr": 0,
+  "files": [],
+  "first": [],
+  "total": 345
+ },
+ "P1": {
+  "id": "P1",
+  "file": "src/core/pipeline.ts",
+  "line": 81,
+  "what": "saved hand layout ignored",
+  "status": "killed",
+  "failedTests": 1,
+  "suiteErr": 0,
+  "files": [
+   "job-1.test.ts"
+  ],
+  "first": [
+   "job-1.test.ts > a hand-saved layout: parts whose board changes are counted in the preview and flagged by the nest as today"
+  ],
+  "total": 28
+ },
+ "P2": {
+  "id": "P2",
+  "file": "src/core/pipeline.ts",
+  "line": 86,
+  "what": "custom-part MPR output on regardless of the switch",
+  "status": "killed",
+  "failedTests": 1,
+  "suiteErr": 0,
+  "files": [
+   "stage2-exit.test.ts"
+  ],
+  "first": [
+   "stage2-exit.test.ts > parallel finishing: simulated without gouges or collisions; the panel round the relief is untouched; the export checker and the program read back agree"
+  ],
+  "total": 88
+ },
+ "P3": {
+  "id": "P3",
+  "file": "src/core/pipeline.ts",
+  "line": 87,
+  "what": "3D MPR output on regardless of the switch",
+  "status": "survived",
+  "failedTests": 0,
+  "suiteErr": 0,
+  "files": [],
+  "first": [],
+  "total": 345
+ },
+ "P4": {
+  "id": "P4",
+  "file": "src/core/pipeline.ts",
+  "line": 92,
+  "what": "shared-line output on regardless of the switch",
+  "status": "killed",
+  "failedTests": 1,
+  "suiteErr": 0,
+  "files": [
+   "nest-shared.test.ts"
+  ],
+  "first": [
+   "nest-shared.test.ts > sample kitchen: measured cut length at least 15 % shorter, part sizes and places unchanged, checks clean"
+  ],
+  "total": 154
+ },
+ "P5": {
+  "id": "P5",
+  "file": "src/core/pipeline.ts",
+  "line": 91,
+  "what": "bridge output on regardless of the switch",
+  "status": "killed",
+  "failedTests": 1,
+  "suiteErr": 0,
+  "files": [
+   "nest-bridges.test.ts"
+  ],
+  "first": [
+   "nest-bridges.test.ts > switch off (default): groups shown, programs unchanged"
+  ],
+  "total": 195
+ },
+ "P6": {
+  "id": "P6",
+  "file": "src/core/pipeline.ts",
+  "line": 98,
+  "what": "flip-side output on regardless of the switches",
+  "status": "killed",
+  "failedTests": 1,
+  "suiteErr": 0,
+  "files": [
+   "nest-flip.test.ts"
+  ],
+  "first": [
+   "nest-flip.test.ts > output off: the side-1 program is only shown; underside holes stay in the per-part program"
+  ],
+  "total": 232
+ },
+ "P7": {
+  "id": "P7",
+  "file": "src/core/pipeline.ts",
+  "line": 106,
+  "what": "validator result thrown away",
+  "status": "killed",
+  "failedTests": 2,
+  "suiteErr": 0,
+  "files": [
+   "nest-flip.test.ts",
+   "stage2-exit.test.ts"
+  ],
+  "first": [
+   "nest-flip.test.ts > output off: the side-1 program is only shown; underside holes stay in the per-part program",
+   "stage2-exit.test.ts > parallel finishing: simulated without gouges or collisions; the panel round the relief is untouched; the export checker and the program read back agree"
+  ],
+  "total": 18
+ }
+}
